@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricista Industrial - CETP Néstor Carlos Kirchner</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f4f7fa;
+            color: #000;
+        }
+
+        /* Header y Logo */
+        header {
+            background-color: #ffffff;
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .logo-container { width: 80px; height: 80px; background: #e0e0e0; display: flex; align-items: center; justify-content: center; font-size: 10px; border-radius: 50%; }
+        .logo-container img{width: 98%;}
+        h1 { margin: 0; font-size: 1.2rem; }
+
+        /* Navbar */
+        nav { padding: 15px 0; display: flex; gap: 15px; justify-content: end; margin: auto; align-items: center;}
+        nav a {
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #000;
+            font-weight: 600;
+            transition: 0.3s;
+            flex-wrap: wrap;
+        }
+        .nav-1 { background-color: #ffd1dc; } 
+        .nav-2 { background-color: #c1e1c1; } 
+        .nav-3 { background-color: #aec6cf; } 
+        .nav-4 { background-color: #fdfd96; } 
+        nav a:hover { background-color: #808080 !important; color: #ffffff !important; }
+
+        /* Contenido */
+        main { padding: 40px; max-width: 1000px; margin: auto; }
+        article {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Layout Columnas */
+        .noticias-container { display: flex; gap: 20px; align-items: flex-start; }
+        .texto-noticia { flex: 1; text-align: justify;}
+        .imagenes-noticia { flex: 0 0 300px; display: flex; flex-direction: column; gap: 20px; }
+        
+        figure { margin: 0; width: 100%; }
+        figure img { width: 100%; border-radius: 10px; background: #eee; min-height: 150px; }
+        .imagenes-noticia figure img:hover {transition: transform 0.4s ease;cursor: pointer;transform: scale(1.05);}
+        figcaption { font-size: 0.8rem; margin-top: 5px; background-color: #555; color: #eee; text-align: center;}
+
+        /* Footer */
+        footer { background-color: #e8e8f8; padding: 20px; text-align: center; font-size: 0.8rem; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header id="arriba">
+    <div class="logo-container"><img src="img/LOGO-CETP--removebg-preview.png" alt="Logo"></div>
+    <h1>Centro de Educación Técnico Profesional<br>Zona sur<br>"Presidente Néstor Carlos Kirchner"</h1>
+    <nav>
+        <a href="index.html" class="nav-1">Inicio</a>
+        <a href="nosotros.html" class="nav-2">Sobre Nosotros</a>
+        <a href="cursos.html" class="nav-3">Cursos</a>
+        <a href="contacto.html" class="nav-4">Contacto</a>
+    </nav>
+</header>
+
+<main>
+    <article>
+        <h2>Curso de Electricista Industrial</h2>
+        <div class="noticias-container">
+            <div class="texto-noticia">
+                <h3>Descripción</h3>
+                <p><strong><em>Convertite en Electricista Industrial con Certificación Oficial</em></strong></p>
+                <p>Formate en una de las áreas técnicas con mayor demanda laboral de la región. El curso está diseñado para brindarte conocimientos prácticos y habilidades reales para trabajar en mantenimiento eléctrico, resolución de fallas y servicios industriales.</p>
+                
+                <h3>¿Qué aprenderás?</h3>
+                <p>Durante el trayecto formativo aprenderás:</p>
+                <ul><li>mantenimiento eléctrico industrial</li>
+                <li>resolución de fallas</li>
+                <li>gestión de servicios</li>
+                <li>interpretación de circuitos</li>
+                <li>interpretación de circuitos</li>
+                <li>seguridad eléctrica y uso de herramientas técnicas.</li></ul>                
+                <h3>Detalles y Requisitos</h3>
+                <p>El curso tiene una duración de <strong>1 año</strong> y es de modalidad <strong>presencial</strong>, otorgando certificación oficial del Ministerio de Educación de la Provincia de Catamarca.</p>
+                <p><strong>Requisitos:</strong> Haber aprobado previamente Auxiliar Electricista (Nivel 1) y Montador Electricista Domiciliario (Nivel 2).</p>
+            </div>
+            
+            <div class="imagenes-noticia">
+                <figure>
+                    <img src="img/electricista-industrial-1.jpeg" alt="Electricista Industrial">
+                    <figcaption>Práctica en entornos industriales.</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/electricista-industrial-2.jpeg" alt="Práctica eléctrica">
+                    <figcaption>Resolución de fallas.</figcaption>
+                </figure>
+                <figure>
+                    <img src="img/electricidad-industrial-3.jpeg" alt="Taller eléctrico">
+                    <figcaption>Interpretación de circuitos.</figcaption>
+                </figure>
+            </div>
+        </div>
+    </article>
+</main>
+
+<footer>
+    ©2026 | Centro de Educación Técnico Profesional - Zona sur - "Presidente Néstor Carlos Kirchner" | Direccion de Educacion Superior.
+    <p>Desarrollado por: MARÍA FERNANDA SANDANDER - 2026</p>
+</footer>
+
+</body>
+</html>

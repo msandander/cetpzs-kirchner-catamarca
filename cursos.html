@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos - Centro de Formación Profesional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f4f7fa;
+            color: #000;
+        }
+
+        /* Header y Logo */
+        header {
+            background-color: #ffffff;
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .logo-container { width: 80px; height: 80px; background: #e0e0e0; display: flex; align-items: center; justify-content: center; font-size: 10px; border-radius: 50%; }
+        .logo-container img { width: 98%; border-radius: 50%; }
+        h1 { margin: 0; font-size: 1.2rem; }
+
+        /* Navbar */
+        nav { padding: 15px 0; display: flex; gap: 15px; justify-content: end; margin: auto; align-items: center;}
+        nav a {
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #000;
+            font-weight: 600;
+            transition: 0.3s;
+            flex-wrap: wrap;
+        }
+        .nav-1 { background-color: #ffd1dc; } /* Rosa pastel */
+        .nav-2 { background-color: #c1e1c1; } /* Verde pastel */
+        .nav-3 { background-color: #aec6cf; } /* Azul pastel */
+        .nav-4 { background-color: #fdfd96; } /* Amarillo pastel */
+        nav a:hover { background-color: #808080 !important; color: #ffffff !important; }
+
+        /* Contenido */
+        main { padding: 40px; max-width: 1000px; margin: auto; }
+        article {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 { color: #000; margin-top: 0; border-left: 5px solid #aec6cf; padding-left: 15px; }
+        
+        /* Tabla de Cursos */
+        .contenedor-tabla { overflow-x: auto; margin-top: 20px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        thead { background-color: #aec6cf; }
+        th { padding: 15px; text-align: left; }
+        td { padding: 15px; border-bottom: 1px solid #ddd; }
+        .img-table { width: 40px; display: block; margin-top: 5px; }
+        .nota-tabla { font-size: 0.85rem; color: #555; margin-top: 15px; font-style: italic; }
+        tbody tr:nth-child(even) {background-color: #c7cbd2;}
+        tbody tr:hover td{background-color: #2F354A; color: #e0e0e0; transition: background-color 0.2s ease;}
+        tbody tr:hover td img{filter: invert();}
+        tbody tr:hover td strong{color: #e0e0e0 !important;}
+        tbody tr:hover td small{color: #e0e0e0 !important;}
+        /* Footer */
+        footer { background-color: #e8e8f8; padding: 20px; text-align: center; font-size: 0.8rem; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container"><img src="img/LOGO-CETP--removebg-preview.png" alt="Logo"></div>
+    <h1>Centro de Educación Técnico Profesional<br>Zona sur<br>"Presidente Néstor Carlos Kirchner"</h1>
+    <nav>
+        <a href="index.html" class="nav-1">Inicio</a>
+        <a href="nosotros.html" class="nav-2">Sobre Nosotros</a>
+        <a href="cursos.html" class="nav-3">Cursos</a>
+        <a href="contacto.html" class="nav-4">Contacto</a>
+    </nav>
+</header>
+
+<main>
+    <article>
+        <h2>Nuestros Cursos Disponibles - Ciclo 2026</h2>
+        <div class="contenedor-tabla">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Curso</th>
+                        <th>Duración</th>
+                        <th>Certificación</th>
+                        <th>Capacidades Clave</th>
+                        <th>Días y Horarios</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Electricista Industrial</strong><img src="img/icono-electricidad.png" alt="logo" class="img-table"></td>
+                        <td>1 Año</td>
+                        <td>Nivel 3</td>
+                        <td>Diagnóstico de fallas, interpretación de planos, montaje de instalaciones, uso de instrumental.<br><a href="electricista.html">Más info</a></td>
+                        <td>Lunes a viernes<br><small>Tarde: 15:00-18:30 / Vespertino: 19:00-22:30</small></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Programación</strong><img src="img/icono-programacion.png" alt="logo" class="img-table"></td>
+                        <td>6 Meses</td>
+                        <td>Nivel 3</td>
+                        <td>HTML, CSS, lógica de programación, herramientas de creación de sitios web.<br><a href="programacion.html">Más info</a></td>
+                        <td>Lunes a viernes<br><small>Tarde: 15:00-18:30 / Vespertino: 19:00-22:30</small></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Montador Tablerista en Sistemas de Potencia</strong><img src="img/icono-panel-electrico.png" alt="logo" class="img-table"></td>
+                        <td>1 Año</td>
+                        <td>Nivel 3</td>
+                        <td>Armado de tableros, cableado de componentes, baja y media tensión, normas de seguridad.<br><a href="tablerista.html">Más info</a></td>
+                        <td>Tres días a la semana<br><small>Vespertino: 19:00-22:30</small></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Instalador de Sistemas de Automatización</strong><img src="img/icono-automatizacion.png" alt="logo" class="img-table"></td>
+                        <td>1 Año y Medio</td>
+                        <td>Nivel 3</td>
+                        <td>Instalación de dispositivos, programación básica de PLC, sensores y actuadores.<br><a href="automatizacion.html">Más info</a></td>
+                        <td>Dos días a la semana<br><small>Vespertino: 19:00-22:30</small></td>
+                    </tr>
+                </tbody>
+            </table>
+            <p class="nota-tabla">* Cursos con resolución ministerial, compatibles con el Plan Progresar.</p>
+        </div>
+    </article>
+</main>
+
+<footer>
+    ©2026 | Centro de Educación Técnico Profesional - Zona sur - "Presidente Néstor Carlos Kirchner" | Direccion de Educacion Superior.
+    <p>Desarrollado por: MARÍA FERNANDA SANDANDER - 2026</p>
+</footer>
+
+</body>
+</html>

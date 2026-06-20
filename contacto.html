@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Centro de Formación Profesional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f4f7fa;
+            color: #000;
+        }
+
+        /* Header y Logo */
+        header {
+            background-color: #ffffff;
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .logo-container { width: 80px; height: 80px; background: #e0e0e0; display: flex; align-items: center; justify-content: center; font-size: 10px; border-radius: 50%; }
+        .logo-container img { width: 98%; border-radius: 50%; }
+        h1 { margin: 0; font-size: 1.2rem; }
+
+        /* Navbar */
+        nav { padding: 15px 0; display: flex; gap: 15px; justify-content: end; margin: auto; align-items: center;}
+        nav a {
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #000;
+            font-weight: 600;
+            transition: 0.3s;
+            flex-wrap: wrap;
+        }
+        .nav-1 { background-color: #ffd1dc; } /* Rosa pastel */
+        .nav-2 { background-color: #c1e1c1; } /* Verde pastel */
+        .nav-3 { background-color: #aec6cf; } /* Azul pastel */
+        .nav-4 { background-color: #fdfd96; } /* Amarillo pastel */
+        nav a:hover { background-color: #808080 !important; color: #ffffff !important; }
+
+        /* Contenido */
+        main { padding: 40px; max-width: 1000px; margin: auto; }
+        article {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .contacto-seccion { display: flex; gap: 50px; flex-wrap: wrap; }
+        .contacto-info, .contacto-formulario { flex: 1; min-width: 300px; }
+        
+        h2, h3 { color: #000; border-left: 5px solid #aec6cf; padding-left: 15px; margin-bottom: 20px; }
+        
+        .redes-sociales { display: flex; gap: 15px; margin-top: 20px; }
+        .redes-sociales img { width: 40px; }
+
+        .contacto-formulario form { display: flex; flex-direction: column; gap: 15px; }
+        input, textarea { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 8px; font-family: 'Poppins', sans-serif; }
+        .btn-enviar { background-color: #aec6cf; border: none; padding: 12px; border-radius: 8px; font-weight: 600; cursor: pointer; transition: 0.3s; }
+        .btn-enviar:hover { background-color: #808080; color: #fff; }
+
+        /* Footer */
+        footer { background-color: #e8e8f8; padding: 20px; text-align: center; font-size: 0.8rem; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container"><img src="img/LOGO-CETP--removebg-preview.png" alt="Logo"></div>
+    <h1>Centro de Educación Técnico Profesional<br>Zona sur<br>"Presidente Néstor Carlos Kirchner"</h1>
+    <nav>
+        <a href="index.html" class="nav-1">Inicio</a>
+        <a href="nosotros.html" class="nav-2">Sobre Nosotros</a>
+        <a href="cursos.html" class="nav-3">Cursos</a>
+        <a href="contacto.html" class="nav-4">Contacto</a>
+    </nav>
+</header>
+
+<main>
+    <article>
+        <div class="contacto-seccion">
+            <div class="contacto-info">
+                <h3>Dirección</h3>
+                <p>Lope de Vega, entre calles, Juana de Ibarbourou y Ramón Ahumada</p>
+                <h3>Síguenos</h3>
+                <div class="redes-sociales">
+                    <a href="https://www.facebook.com/p/Centro-de-Educaci%C3%B3n-T%C3%A9cnico-Profesional-Pte-N%C3%A9stor-Kirchner-100088074768774/"><img src="img/logo-face-negro.png" alt="Facebook"></a>
+                    <a href="https://www.instagram.com/centronestorkirchner/"><img src="img/logo-insta-negro.png" alt="Instagram"></a>
+                    <a href="https://wa.me/5493834584254"><img src="img/logo-wsp-negro.png" alt="WhatsApp"></a>
+                    <a href="mailto:cetp-nkirchner@catamarca.edu.ar"><img src="img/logo-mail-negro.png" alt="Mail"></a>
+                </div>
+            </div>
+
+            <div class="contacto-formulario">
+                <h2>Formulario de contacto</h2>
+                <form method="get" action="recibido.html">
+                    <input type="text" placeholder="Ingresa tu nombre" required>
+                    <input type="email" placeholder="Ingresa tu e-mail" required>
+                    <textarea placeholder="Escribe tu mensaje" rows="6" required></textarea>
+                    <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </article>
+</main>
+
+<footer>
+    ©2026 | Centro de Educación Técnico Profesional - Zona sur - "Presidente Néstor Carlos Kirchner" | Direccion de Educacion Superior.
+    <p>Desarrollado por: MARÍA FERNANDA SANDANDER - 2026</p>
+</footer>
+
+</body>
+</html>

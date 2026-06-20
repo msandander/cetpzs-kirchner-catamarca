@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros - Centro de Formación Profesional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f4f7fa;
+            color: #000;
+        }
+
+        /* Header y Logo */
+        header {
+            background-color: #ffffff;
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .logo-container { width: 80px; height: 80px; background: #e0e0e0; display: flex; align-items: center; justify-content: center; font-size: 10px; border-radius: 50%; }
+        .logo-container img{width: 98%;}
+        h1 { margin: 0; font-size: 1.2rem; }
+
+        /* Navbar */
+        nav { padding: 15px 0; display: flex; gap: 15px; justify-content: end; margin: auto; align-items: center;}
+        nav a {
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #000;
+            font-weight: 600;
+            transition: 0.3s;
+            flex-wrap: wrap;
+        }
+        .nav-1 { background-color: #ffd1dc; } /* Rosa pastel */
+        .nav-2 { background-color: #c1e1c1; } /* Verde pastel */
+        .nav-3 { background-color: #aec6cf; } /* Azul pastel */
+        .nav-4 { background-color: #fdfd96; } /* Amarillo pastel */
+        nav a:hover { background-color: #808080 !important; color: #ffffff !important; }
+
+        /* Contenido */
+        main { padding: 40px; max-width: 1000px; margin: auto; }
+        article {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 { color: #000; margin-top: 0; }
+        h3 { color: #333; }
+        .texto-institucional { text-align: justify; line-height: 1.6; }
+        .imagenes-nosotros{margin: 0; width: 100%; justify-content: center; display: flex;}
+        figcaption{font-size: 0.8rem; margin-top: 5px; background-color: #555; color: #eee; text-align: center;}
+        /* Footer */
+        footer { background-color: #e8e8f8; padding: 20px; text-align: center; font-size: 0.8rem; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container"><img src="img/LOGO-CETP--removebg-preview.png" alt="Logo"></div>
+    <h1>Centro de Educación Técnico Profesional<br>Zona sur<br>"Presidente Néstor Carlos Kirchner"</h1>
+    <nav>
+        <a href="index.html" class="nav-1">Inicio</a>
+        <a href="nosotros.html" class="nav-2">Sobre Nosotros</a>
+        <a href="cursos.html" class="nav-3">Cursos</a>
+        <a href="contacto.html" class="nav-4">Contacto</a>
+    </nav>
+</header>
+
+<main>
+    <article>
+        <h2>SOBRE NOSOTROS</h2>
+        <div class="texto-institucional">
+            <h3>Orígenes</h3>
+            <p>La institución fue creada el 2 de marzo de 2022. Su propósito es responder a las necesidades socio-productivas locales y regionales, promoviendo el uso de nuevas tecnologías y el aprovechamiento de energías renovables.</p>
+            <div class="imagenes-nosotros">
+                <figure>
+                    <img src="img/foto-frente-isti.jpg" alt="cetp">
+                    <figcaption>Imágen del frente</figcaption>
+                </figure>
+            </div>
+            <h3>Nuestra Misión</h3>
+            <p>Se centra en favorecer el crecimiento personal y profesional de jóvenes y adultos, brindando acciones formativas, culturales y sociales a los sectores con menos oportunidades. Su objetivo final es fomentar la igualdad, las relaciones solidarias y contribuir a una sociedad más productiva, emprendedora, justa y solidaria.</p>
+            
+            <h3>Nuestra Visión</h3>
+            <p>Ser reconocidos como el centro de formación técnica referente en la región, caracterizado por su compromiso con la excelencia educativa, la innovación pedagógica y la estrecha vinculación con los sectores productivos y tecnológicos locales.</p>
+            
+            <h3>Valores Institucionales</h3>
+            <ul>
+                <li><strong>Compromiso:</strong> Con la educación pública y gratuita.</li>
+                <li><strong>Responsabilidad:</strong> En la formación de futuros profesionales.</li>
+                <li><strong>Excelencia:</strong> En la enseñanza de habilidades técnicas reales.</li>
+                <li><strong>Inclusión:</strong> Fomentando oportunidades para toda la comunidad.</li>
+            </ul>
+        </div>
+    </article>
+</main>
+
+<footer>
+    ©2026 | Centro de Educación Técnico Profesional - Zona sur - "Presidente Néstor Carlos Kirchner" | Direccion de Educacion Superior.
+    <p>Desarrollado por: MARÍA FERNANDA SANDANDER - 2026</p>
+</footer>
+
+</body>
+</html>
